@@ -4,7 +4,7 @@ export const sectionSEOConfig: Record<string, SEOProps> = {
   home: {
     title: 'Shaheera Sadia — Front-End Developer',
     description:
-      'Shaheera Sadia — Front-End Developer building fast React, Next.js, PWAs, JavaScript (ES6+), and Vite web applications. Verified projects: SecuLens AI, Toolkit Pro, Brand Identity Generator, and App Tool.',
+      'Shaheera Sadia — Front-End Developer building fast React, Next.js, PWAs, JavaScript (ES6+), and Vite web applications. Verified projects: SecuLens AI, Toolkit Pro, Brand Identity Generator, App Tool, Hot Cake Bakers, and LeadPilot AI.',
     keywords: [
       'Shaheera Sadia',
       'Front-End Developer',
@@ -19,6 +19,7 @@ export const sectionSEOConfig: Record<string, SEOProps> = {
       'SecuLens AI',
       'Toolkit Pro',
       'Brand Identity Generator',
+      'LeadPilot AI',
     ],
     canonicalPath: '/',
     ogImage: '/og-image.png',
@@ -55,11 +56,12 @@ export const sectionSEOConfig: Record<string, SEOProps> = {
   projects: {
     title: 'Featured Projects & Case Studies | Shaheera Sadia',
     description:
-      'Explore live production web applications and tools built by Shaheera Sadia, including SecuLens AI, Brand Identity Generator, Toolkit Pro, and client-side utilities.',
+      'Explore live production web applications and tools built by Shaheera Sadia, including SecuLens AI, Brand Identity Generator, Toolkit Pro, Hot Cake Bakers, LeadPilot AI, and client-side utilities.',
     keywords: [
       'React Projects',
       'Front-End Portfolio',
       'SecuLens AI',
+      'LeadPilot AI',
       'Cybersecurity Code Auditor',
       'Web Application Case Studies',
       'Production Web Apps',

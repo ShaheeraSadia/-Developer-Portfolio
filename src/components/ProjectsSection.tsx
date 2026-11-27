@@ -25,6 +25,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
   const categories = [
     { id: 'all', label: 'All Projects' },
     { id: 'AI & Cybersecurity', label: 'AI & Cybersecurity' },
+    { id: 'AI & Automation', label: 'AI & Automation' },
     { id: 'Web Utilities & Design Systems', label: 'Design Systems' },
     { id: 'Web Utilities & SaaS Engine', label: 'Client-Side Utilities' },
     { id: 'Web Utilities & Catalog Hub', label: 'Catalog & Utilities' },
@@ -94,6 +95,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
                       alt={`${project.title} preview`}
                       className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                       loading="lazy"
+                      referrerPolicy="no-referrer"
                       onError={(e) => {
                         (e.currentTarget as HTMLElement).style.opacity = '0.4';
                       }}

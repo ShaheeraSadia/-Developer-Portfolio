@@ -39,7 +39,7 @@ export const developerConfig: DeveloperConfig = {
 export const resumeSummary = {
   headline: 'Front-End Developer | Remote (React, Next.js, JavaScript, PWAs, Tailwind CSS)',
   summary:
-    'Front-End Developer engineering accessible, performance-driven web applications, PWAs, and client-side browser utilities since 2021. Proficient in React, Next.js, modern JavaScript (ES6+), Vite, and Tailwind CSS with practical expertise in off-thread Web Worker compute, responsive mobile-first architectures, and WCAG 2.1 AA accessibility standards. Creator of production web applications including SecuLens AI Code Auditor, Toolkit Pro, Brand Identity Generator, App Tool, and Hot Cake Bakers.',
+    'Front-End Developer engineering accessible, performance-driven web applications, PWAs, and client-side browser utilities since 2021. Proficient in React, Next.js, modern JavaScript (ES6+), Vite, and Tailwind CSS with practical expertise in off-thread Web Worker compute, responsive mobile-first architectures, and WCAG 2.1 AA accessibility standards. Creator of production web applications including SecuLens AI Code Auditor, Toolkit Pro, Brand Identity Generator, App Tool, Hot Cake Bakers, and LeadPilot AI.',
   availability: 'Available immediately | Remote | Full-Time & Contract (40 hrs/wk)',
 };
 
@@ -142,6 +142,17 @@ export const featuredToolsData: FeaturedToolItem[] = [
     problemSolved: 'Local bakeries rely on static social media pages without a structured digital menu, dark/light viewing, or an organized way to build takeout orders.',
     whatBuilt: 'Engineered a responsive storefront featuring an interactive Order Bag drawer, photo lightbox, WhatsApp order routing, and Google Maps directions.',
     description: 'Production storefront for Hot Cake Bakers featuring categorized morning & evening menus, interactive Order Bag, theme switcher, and one-tap WhatsApp & Google Maps integration.',
+  },
+  {
+    application: 'LeadPilot AI — Lead Qualification & Follow-Up Pipeline',
+    category: 'AI & Automation',
+    coreFocus: 'AI lead intake, qualification scoring & follow-up pipeline workspace',
+    keyTech: 'React, Vite, Tailwind CSS, AI Workflow, Vercel',
+    liveUrl: 'https://leadpilot-ai-six-dun.vercel.app/',
+    image: '/assets/images/project_leadpilot_ai_1795620524450.jpg',
+    problemSolved: 'Sales and outreach workflows often scatter incoming lead intake notes, qualification criteria, and follow-up drafts across disconnected tools.',
+    whatBuilt: 'Built an AI-powered lead qualification workspace combining structured lead intake, qualification scoring stages, and an interactive follow-up pipeline.',
+    description: 'AI-powered lead intake, qualification scoring, and follow-up pipeline workspace built with React, Vite, and Tailwind CSS.',
   },
 ];
 
@@ -450,6 +461,66 @@ export function buildWhatsAppOrderUrl(bagItems, bakeryPhone) {
       { metricName: 'Customer Ordering', before: 'Manual phone call / DMs', after: 'Order Bag + WhatsApp', improvement: 'Structured order link' },
       { metricName: 'Storefront Access', before: 'Static social images', after: 'Responsive Web App', improvement: 'Direct menu & maps' },
       { metricName: 'Viewing Comfort', before: 'Single fixed contrast', after: 'Dark & Light Theme', improvement: 'Theme toggle' },
+    ],
+  },
+  {
+    id: 'leadpilot-ai',
+    title: 'LeadPilot AI — Lead Qualification & Follow-Up Pipeline',
+    tagline: 'AI-powered lead intake, qualification scoring, and follow-up pipeline workspace engineered for structured outreach and deal tracking.',
+    category: 'AI & Automation',
+    year: '2026',
+    role: 'Lead Front-End & AI Workflow Developer',
+    clientOrContext: 'AI Sales & Pipeline Workspace',
+    featured: true,
+    status: 'production',
+    image: '/assets/images/project_leadpilot_ai_1795620524450.jpg',
+    problemSolved: 'Inbound leads frequently stall when qualification checks, pipeline status tracking, and personalized follow-up drafting live in separate tools.',
+    whatBuilt: 'Engineered an integrated workspace with structured lead intake, AI-assisted qualification scoring, stage progression controls, and follow-up drafting.',
+    metrics: [
+      { label: 'Core Workflow', value: 'Intake & Scoring', change: 'Lead qualification pipeline', isPositive: true },
+      { label: 'Outreach Tools', value: 'Follow-Up Pipeline', change: 'AI-assisted draft workflow', isPositive: true },
+      { label: 'Interface', value: 'Fully Responsive', change: 'Built with React & Tailwind', isPositive: true },
+    ],
+    stack: ['React', 'JavaScript (ES6+)', 'Vite', 'Tailwind CSS', 'AI Pipeline', 'Vercel'],
+    summary:
+      'Built LeadPilot AI, an interactive lead qualification and follow-up pipeline workspace that streamlines inbound lead intake, structured qualification scoring, pipeline stage management, and tailored follow-up messaging inside a unified React interface.',
+    challenges: [
+      'Keeping lead intake records, qualification scoring breakdowns, and follow-up drafts synchronized cleanly within a single responsive workspace.',
+      'Designing accessible modal dialogs, datetime scheduling inputs, and pipeline state filters with keyboard and screen-reader ARIA attributes.',
+      'Handling asynchronous AI evaluation states and error recovery gracefully without interrupting pipeline navigation.',
+    ],
+    architecturalDecisions: [
+      'Structured modular React state views separating pipeline stages, individual lead qualification details, and follow-up draft composition.',
+      'Used Tailwind CSS utility tokens paired with Plus Jakarta Sans, DM Sans, and JetBrains Mono for scannable data hierarchy.',
+      'Implemented ARIA-labeled interactive controls, keyboard-accessible dialogs, and resilient loading/error handling states.',
+    ],
+    impactDescription:
+      'Delivers a focused, unified workspace for qualifying incoming leads and managing structured follow-ups without context switching.',
+    liveUrl: 'https://leadpilot-ai-six-dun.vercel.app/',
+    codeSnippet: {
+      filename: 'leadQualificationPipeline.js',
+      language: 'javascript',
+      code: `// Classifies lead intake priority and maps next follow-up stage
+export function qualifyLeadStage(lead) {
+  const priority =
+    lead.fitScore >= 85 && lead.intentLevel === 'High'
+      ? 'Qualified'
+      : lead.fitScore >= 60
+        ? 'Warm'
+        : 'Prospect';
+
+  return {
+    ...lead,
+    stage: priority,
+    followUpScheduledAt: lead.scheduledAt || null,
+  };
+}`,
+      explanation: 'Evaluates lead qualification inputs to assign pipeline stages and organize scheduled follow-up actions cleanly.',
+    },
+    benchmarkComparison: [
+      { metricName: 'Lead Triage', before: 'Disconnected spreadsheets', after: 'Qualification Pipeline', improvement: 'Structured stages' },
+      { metricName: 'Follow-Up Prep', before: 'Manual copy & paste', after: 'Integrated Draft Flow', improvement: 'Unified workspace' },
+      { metricName: 'Accessibility UI', before: 'Unlabeled custom cards', after: 'ARIA-Labeled Controls', improvement: 'Accessible workspace' },
     ],
   },
   {

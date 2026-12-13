@@ -41,10 +41,10 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onNavigate }) => {
 
     const typed = new Typed(typedTargetRef.current, {
       strings: [
+        'Full-Stack Web Developer',
         'Front-End Developer',
-        'React & Next.js Engineer',
-        'PWA & Web App Specialist',
-        'Performance Architect',
+        'React & TypeScript Engineer',
+        'Next.js & REST API Builder',
       ],
       typeSpeed: 45,
       backSpeed: 28,
@@ -124,7 +124,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume, onNavigate }) => {
 
             {/* Narrative Summary */}
             <p className="text-sm sm:text-base text-white leading-relaxed max-w-xl font-normal">
-              Front-End Developer specializing in React, Next.js, modern JavaScript (ES6+), Vite, and high-performance client-side architectures with Progressive Web Apps (PWAs) and off-thread Web Workers.
+              Front-End &amp; Full-Stack Web Developer specializing in React, TypeScript, Next.js, Express.js &amp; Vercel serverless APIs, PWAs, and high-performance client-side Web Worker architectures.
             </p>
 
             {/* Connect Bar */}

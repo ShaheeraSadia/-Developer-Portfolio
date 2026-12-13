@@ -2,30 +2,35 @@ import { SEOProps } from '../hooks/useSEO';
 
 export const sectionSEOConfig: Record<string, SEOProps> = {
   home: {
-    title: 'Shaheera Sadia — Front-End Developer',
+    title: 'Shaheera Sadia — Front-End & Full-Stack Web Developer',
     description:
-      'Shaheera Sadia — Front-End Developer building fast React, Next.js, PWAs, JavaScript (ES6+), and Vite web applications. Verified projects: SecuLens AI, Toolkit Pro, Brand Identity Generator, App Tool, Hot Cake Bakers, and LeadPilot AI.',
+      'Shaheera Sadia — Front-End & Full-Stack Web Developer building React, TypeScript, Next.js, Express.js, REST APIs, Recharts, and PWA web applications. Verified projects: LeadPilot AI, SecuLens AI, Toolkit Pro, Brand Identity Generator, App Tool, and Hot Cake Bakers.',
     keywords: [
       'Shaheera Sadia',
       'Front-End Developer',
+      'Full-Stack Web Developer',
       'React Developer',
+      'TypeScript',
       'Next.js Developer',
+      'Express.js',
+      'REST APIs',
+      'Recharts',
       'PWAs',
       'Progressive Web Apps',
       'Web Workers',
       'JavaScript',
       'Tailwind CSS',
       'Vite',
+      'LeadPilot AI',
       'SecuLens AI',
       'Toolkit Pro',
       'Brand Identity Generator',
-      'LeadPilot AI',
     ],
     canonicalPath: '/',
     ogImage: '/og-image.png',
   },
   about: {
-    title: 'About Shaheera Sadia | Front-End Developer',
+    title: 'About Shaheera Sadia | Front-End & Full-Stack Web Developer',
     description:
       'Discover Shaheera Sadia’s engineering journey since 2021, core philosophy, and dedication to fast, accessible, client-side web tools.',
     keywords: [
@@ -73,10 +78,14 @@ export const sectionSEOConfig: Record<string, SEOProps> = {
   skills: {
     title: 'Technical Skills Matrix & Stack | Shaheera Sadia',
     description:
-      'Comprehensive technical skills breakdown: React, Next.js, PWAs, JavaScript (ES6+), Vite, Tailwind CSS, Web Workers, Canvas API, and WCAG AA accessibility standards.',
+      'Comprehensive technical skills breakdown: React, TypeScript, Next.js, Express.js & Vercel Serverless APIs, REST API Integration, Recharts, PWAs, JavaScript (ES6+), Vite, Tailwind CSS, Web Workers, and WCAG AA accessibility.',
     keywords: [
       'React Skills',
+      'TypeScript',
       'Next.js',
+      'Express.js',
+      'REST API Integration',
+      'Recharts',
       'PWAs',
       'Web Workers',
       'JavaScript Expertise',

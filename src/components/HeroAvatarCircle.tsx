@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
+import { Code2 } from 'lucide-react';
 
 export const HeroAvatarCircle: React.FC = () => {
   return (
@@ -50,17 +51,12 @@ export const HeroAvatarCircle: React.FC = () => {
           Web Workers
         </motion.div>
 
-        {/* Center Content Area with Profile Portrait */}
+        {/* Center Content Area with Developer Monogram Emblem */}
         <div className="relative z-10 flex flex-col items-center justify-center text-center px-4 sm:px-6 space-y-2 sm:space-y-2.5">
-          {/* Portrait Photo with Verified Ring */}
+          {/* Code Emblem with Verified Ring */}
           <div className="relative group">
-            <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-full overflow-hidden border-2 border-blue-500/60 p-0.5 bg-[#0a0d12] shadow-lg shadow-blue-500/20">
-              <img
-                src="/assets/aistudio/OIP_3c866659.jpg"
-                alt="Shaheera Sadia - Front-End Developer"
-                className="w-full h-full object-cover rounded-full"
-                loading="eager"
-              />
+            <div className="w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-full flex items-center justify-center border-2 border-blue-500/60 bg-gradient-to-br from-[#0f172a] to-[#0a0d12] shadow-lg shadow-blue-500/20">
+              <Code2 className="w-9 h-9 sm:w-11 sm:h-11 text-blue-400" />
             </div>
             {/* Online Status Indicator */}
             <span
@@ -76,7 +72,7 @@ export const HeroAvatarCircle: React.FC = () => {
 
           {/* Subtitle / Focus */}
           <span className="text-[11px] sm:text-xs font-mono uppercase tracking-wider text-blue-400 font-semibold">
-            Front-End Developer
+            Front-End &amp; Full-Stack
           </span>
 
           {/* Availability Status Pill */}
@@ -88,7 +84,7 @@ export const HeroAvatarCircle: React.FC = () => {
           </div>
 
           <span className="text-[10px] sm:text-[11px] font-mono text-slate-300">
-            React • Next.js • PWAs • Web Workers
+            React • TypeScript • Next.js • APIs
           </span>
         </div>
       </div>

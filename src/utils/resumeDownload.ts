@@ -64,7 +64,7 @@ ${achievementsStr}
     .join('\n\n');
 
   return `${developerConfig.name.toUpperCase()}
-${developerConfig.role}
+Front-End & Full-Stack Web Developer • React, TypeScript, Next.js
 ${contactLine}
 ${locationLine}
 
@@ -151,7 +151,7 @@ ${cert.credentialUrl ? `[View Credential](${cert.credentialUrl})` : ''}`;
     .join('\n\n');
 
   return `# ${developerConfig.name}
-**${developerConfig.role}**  
+**Front-End & Full-Stack Web Developer** | React, TypeScript, Next.js  
 ${contact}
 
 ---
@@ -231,7 +231,7 @@ export function generateResumeHtml(): string {
   </div>
 
   <h1>${developerConfig.name}</h1>
-  <div style="font-size: 14px; font-weight: 600; color: #2563eb; margin-bottom: 6px;">${developerConfig.role}</div>
+  <div style="font-size: 14px; font-weight: 600; color: #2563eb; margin-bottom: 6px;">Front-End &amp; Full-Stack Web Developer • React, TypeScript, Next.js</div>
   <div class="contact">
     Email: <a href="mailto:${developerConfig.email}">${developerConfig.email}</a> •
     Portfolio: <a href="https://shaheera-sadia.vercel.app">shaheera-sadia.vercel.app</a> •

@@ -32,7 +32,11 @@ export const SkillsMatrix: React.FC = () => {
 
   const coreStackPills = [
     { name: 'React', badge: 'Component Architecture', primary: true },
+    { name: 'TypeScript', badge: 'Strict Props & Contracts', primary: true },
     { name: 'Next.js', badge: 'App Router & SSR', primary: true },
+    { name: 'Express.js & Serverless', badge: 'Node & Vercel API Routes', primary: true },
+    { name: 'REST API Integration', badge: 'FastAPI + Express & Retry', primary: true },
+    { name: 'Recharts & Chart.js', badge: 'Pipeline & Analytics Charts', primary: true },
     { name: 'PWAs', badge: 'Offline & Service Workers', primary: true },
     { name: 'Web Workers', badge: 'Off-Thread Compute', primary: true },
     { name: 'JavaScript (ES6+)', badge: 'Modern Async & DOM', primary: true },

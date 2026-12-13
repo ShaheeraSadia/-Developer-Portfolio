@@ -57,11 +57,11 @@ export function generateNativeVectorPdf(filename = 'Shaheera_Sadia_Resume.pdf'):
   doc.text(developerConfig.name.toUpperCase(), margin, y + 14);
   y += 20;
 
-  // Single Role Title — completely consistent with portfolio
+  // Single Role Title — aligned for technical recruiters
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(10.5);
   doc.setTextColor(37, 99, 235); // #2563eb
-  doc.text(`${developerConfig.role}   |   Web Applications Since 2021`, margin, y + 8);
+  doc.text('Front-End & Full-Stack Web Developer • React, TypeScript, Next.js   |   Since 2021', margin, y + 8);
   y += 15;
 
   // Contact Info Line 1 & Line 2 (Cleanly formatted into 2 lines so LinkedIn is never cut off)
@@ -313,7 +313,7 @@ function createResumePdfContainer(): HTMLDivElement {
             ${developerConfig.name}
           </h1>
           <p style="margin: 4px 0 0 0; font-size: 13px; font-weight: 600; color: #2563eb;">
-            ${developerConfig.role} &bull; Since 2021
+            Front-End &amp; Full-Stack Web Developer &bull; React, TypeScript, Next.js &bull; Since 2021
           </p>
         </div>
         <div style="text-align: right; font-size: 11px; color: #475569; line-height: 1.5;">

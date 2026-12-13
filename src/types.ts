@@ -47,7 +47,7 @@ export interface ExperienceItem {
   company: string;
   period: string;
   location: string;
-  type: 'Full-time' | 'Contract' | 'Advisory';
+  type: 'Independent' | 'Freelance / Client' | 'Full-time' | 'Contract' | 'Advisory';
   summary: string;
   achievements: string[];
   technologies: string[];

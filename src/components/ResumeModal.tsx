@@ -104,7 +104,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
   if (!isOpen) return null;
 
   const atsPlainText = `Shaheera Sadia
-${developerConfig.role} | Remote (Since 2021)
+Front-End & Full-Stack Web Developer | React, TypeScript, Next.js | Remote (Since 2021)
 
 Email: ${developerConfig.email} | Portfolio: shaheera-sadia.vercel.app | GitHub: ${developerConfig.github.replace('https://', '')} | LinkedIn: ${developerConfig.linkedin.replace('https://', '').replace(/^www\./, '').replace(/\/$/, '')}
 
@@ -148,7 +148,7 @@ ${educationCertificationsData
 `;
 
   const markdownContent = `# ${developerConfig.name}
-**${developerConfig.role}** | ${developerConfig.location}
+**Front-End & Full-Stack Web Developer** | React, TypeScript, Next.js | ${developerConfig.location}
 
 **Email:** ${developerConfig.email} | **Portfolio:** https://shaheera-sadia.vercel.app | **GitHub:** ${developerConfig.github} | **LinkedIn:** ${developerConfig.linkedin}
 
@@ -251,7 +251,7 @@ ${cert.description}`
                   ATS Ready
                 </span>
               </div>
-              <p className="text-xs text-slate-300">Front-End Developer • 5+ Years Experience • Remote</p>
+              <p className="text-xs text-slate-300">Front-End &amp; Full-Stack Developer • React, TypeScript, Next.js • Remote</p>
             </div>
           </div>
 
@@ -469,7 +469,7 @@ ${cert.description}`
                     {developerConfig.name}
                   </h1>
                   <p className="text-sm sm:text-base text-blue-400 print:text-blue-700 font-semibold">
-                    {developerConfig.role}
+                    Front-End &amp; Full-Stack Web Developer • React, TypeScript, Next.js
                   </p>
                 </div>
                 <div className="text-xs text-slate-300 print:text-neutral-700 space-y-1 font-mono">
@@ -770,7 +770,7 @@ ${cert.description}`
         <div className="flex flex-col sm:flex-row sm:items-center justify-between px-5 py-3.5 border-t border-[#1e293b] bg-[#0a0d12] gap-3 print:hidden shrink-0">
           <div className="flex items-center gap-2 text-xs text-slate-400 font-mono">
             <FileCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-            <span>ATS Compliant Resume • 5+ Years Experience • Remote</span>
+            <span>ATS Compliant Resume • React, TypeScript, Next.js • Remote</span>
           </div>
 
           <div className="flex flex-wrap items-center gap-2 text-xs">

@@ -3,8 +3,8 @@ import { DeveloperConfig, Project, ExperienceItem, PhilosophyPillar, SkillCatego
 export const developerConfig: DeveloperConfig = {
   name: 'Shaheera Sadia',
   handle: 'shaheera-sadia.vercel.app',
-  role: 'Front-End & Mobile Application Developer',
-  level: 'Front-End & Mobile Application Developer',
+  role: 'Front-End & Full-Stack Web Developer',
+  level: 'Front-End & Full-Stack Web Developer',
   location: 'Remote (Pakistan, UTC+5)',
   timezone: 'PKT (UTC+5)',
   status: 'available_for_opportunities',
@@ -18,13 +18,16 @@ export const developerConfig: DeveloperConfig = {
   rss: 'https://shaheera-sadia.vercel.app/rss.xml',
   coreStack: [
     'React',
+    'TypeScript',
     'Next.js',
     'JavaScript (ES6+)',
+    'Express.js & Serverless APIs',
+    'REST API Integration',
+    'Recharts & Chart.js',
     'Progressive Web Apps (PWA)',
     'Client-Side Web Workers',
     'Vite',
     'Tailwind CSS',
-    'HTML5 & CSS3',
     'Git',
     'Vercel',
   ],
@@ -37,26 +40,26 @@ export const developerConfig: DeveloperConfig = {
 };
 
 export const resumeSummary = {
-  headline: 'Front-End Developer | Remote (React, Next.js, JavaScript, PWAs, Tailwind CSS)',
+  headline: 'Front-End & Full-Stack Web Developer • React, TypeScript, Next.js',
   summary:
-    'Front-End Developer engineering accessible, performance-driven web applications, PWAs, and client-side browser utilities since 2021. Proficient in React, Next.js, modern JavaScript (ES6+), Vite, and Tailwind CSS with practical expertise in off-thread Web Worker compute, responsive mobile-first architectures, and WCAG 2.1 AA accessibility standards. Creator of production web applications including SecuLens AI Code Auditor, Toolkit Pro, Brand Identity Generator, App Tool, Hot Cake Bakers, and LeadPilot AI.',
+    'Front-End & Full-Stack Web Developer engineering accessible, performance-driven web applications, PWAs, and client-side browser utilities since 2021. Proficient in React, TypeScript, Next.js, modern JavaScript (ES6+), Express.js & Vercel serverless APIs, REST API integration (FastAPI + Express), Recharts data visualization, Vite, and Tailwind CSS with practical expertise in off-thread Web Worker compute and WCAG 2.1 AA accessibility. Creator of production web applications including LeadPilot AI, SecuLens AI Code Auditor, Toolkit Pro, Brand Identity Generator, App Tool, and Hot Cake Bakers.',
   availability: 'Available immediately | Remote | Full-Time & Contract (40 hrs/wk)',
 };
 
 export const aboutMeData = {
   headline: 'I build clean, high-performance web applications centered on real user needs.',
   subHeadline:
-    'Shaheera Sadia — Front-End & Mobile Application Developer specializing in React, JavaScript, and responsive client-side architectures.',
+    'Shaheera Sadia — Front-End & Full-Stack Web Developer specializing in React, TypeScript, Next.js, Express.js APIs, and responsive client-side architectures.',
   whoIAm:
-    'I am a Front-End & Mobile Application Developer with practical engineering experience since 2021 building user-centric interfaces, performance-driven web tools, and responsive digital products.',
+    'I am a Front-End & Full-Stack Web Developer with practical engineering experience since 2021 building full-stack API-driven applications, user-centric interfaces, and responsive web utilities.',
   whereBased:
     'Based in Pakistan (PKT / UTC+5), working smoothly and synchronously with global remote teams across US, Europe, and Asia-Pacific time zones.',
   lookingFor:
-    'Looking for full-time front-end engineering roles, long-term contracts, or high-impact freelance product work building fast React & web applications.',
+    'Looking for full-time front-end or full-stack engineering roles, long-term contracts, or high-impact freelance product work building React, TypeScript & Next.js applications.',
   availability:
     'Immediately available to start (Full-Time or Contract, 40 hours/week).',
   fullBio:
-    "I am a Front-End & Mobile Application Developer with a strong focus on building user-centric interfaces, performance-driven web tools, and responsive web applications. My journey started on freeCodeCamp in 2021, and since then, I've focused on translating complex user requirements into smooth, intuitive UI designs.\n\nI specialize in React, modern JavaScript (ES6+), Vite, and Tailwind CSS, with an emphasis on browser capabilities (Web Workers and client-side compute) to build fast web utilities with instant responsiveness and total user privacy.",
+    "I am a Front-End & Full-Stack Web Developer with a strong focus on building user-centric interfaces, API-driven web apps, and client-side browser utilities. My journey started on freeCodeCamp in 2021, and since then, I've focused on translating complex user and backend workflows into smooth, reliable web products.\n\nI specialize in React, TypeScript, Next.js, modern JavaScript (ES6+), Vite, and Tailwind CSS alongside Express.js serverless endpoints, multi-backend REST API integration, and browser-native Web Workers.",
   milestones: [
     { year: '2021', title: 'freeCodeCamp Genesis', description: 'Began intensive journey mastering modern JavaScript algorithms, responsive design, and component-driven front-ends.' },
     { year: '2022', title: 'Interactive Web & Dashboards', description: 'Built client-focused SPAs, responsive data interfaces, and localized WordPress/XAMPP database workflows.' },
@@ -146,13 +149,15 @@ export const featuredToolsData: FeaturedToolItem[] = [
   {
     application: 'LeadPilot AI — Lead Qualification & Follow-Up Pipeline',
     category: 'AI & Automation',
-    coreFocus: 'AI lead intake, qualification scoring & follow-up pipeline workspace',
-    keyTech: 'React, Vite, Tailwind CSS, AI Workflow, Vercel',
+    coreFocus: 'AI lead intake, qualification scoring, Recharts analytics & multi-backend REST pipeline',
+    keyTech: 'React, TypeScript, Tailwind CSS, Recharts, Express/Serverless, FastAPI',
     liveUrl: 'https://leadpilot-ai-six-dun.vercel.app/',
+    githubUrl: 'https://github.com/ShaheeraSadia/leadpilot-frontend',
+    repoName: 'leadpilot-frontend',
     image: '/assets/images/project_leadpilot_ai_1795620524450.jpg',
-    problemSolved: 'Sales and outreach workflows often scatter incoming lead intake notes, qualification criteria, and follow-up drafts across disconnected tools.',
-    whatBuilt: 'Built an AI-powered lead qualification workspace combining structured lead intake, qualification scoring stages, and an interactive follow-up pipeline.',
-    description: 'AI-powered lead intake, qualification scoring, and follow-up pipeline workspace built with React, Vite, and Tailwind CSS.',
+    problemSolved: 'Sales and outreach workflows scatter incoming lead intake, qualification scoring, pipeline analytics, and follow-up drafts across disconnected tools and brittle API layers.',
+    whatBuilt: 'Engineered a strictly typed React & TypeScript workspace featuring Recharts pipeline health visualizations, Express/Vercel serverless proxy routes, and FastAPI REST integration with 400/404/502 error & retry handling.',
+    description: 'Full-stack lead qualification and follow-up pipeline built with React, TypeScript, Tailwind CSS, Recharts, Express/Vercel serverless endpoints, and FastAPI integration.',
   },
 ];
 
@@ -466,61 +471,69 @@ export function buildWhatsAppOrderUrl(bagItems, bakeryPhone) {
   {
     id: 'leadpilot-ai',
     title: 'LeadPilot AI — Lead Qualification & Follow-Up Pipeline',
-    tagline: 'AI-powered lead intake, qualification scoring, and follow-up pipeline workspace engineered for structured outreach and deal tracking.',
+    tagline: 'Full-stack AI lead intake, qualification scoring, Recharts pipeline analytics, and follow-up workspace backed by Express/Vercel serverless APIs and FastAPI.',
     category: 'AI & Automation',
     year: '2026',
-    role: 'Lead Front-End & AI Workflow Developer',
+    role: 'Front-End & Full-Stack Developer',
     clientOrContext: 'AI Sales & Pipeline Workspace',
     featured: true,
     status: 'production',
+    repoName: 'leadpilot-frontend',
     image: '/assets/images/project_leadpilot_ai_1795620524450.jpg',
-    problemSolved: 'Inbound leads frequently stall when qualification checks, pipeline status tracking, and personalized follow-up drafting live in separate tools.',
-    whatBuilt: 'Engineered an integrated workspace with structured lead intake, AI-assisted qualification scoring, stage progression controls, and follow-up drafting.',
+    problemSolved: 'Inbound leads stall when qualification scoring, pipeline health analytics, and follow-up drafting sit across disconnected tools or fail silently on cross-backend API errors.',
+    whatBuilt: 'Built a strictly typed React + TypeScript application featuring Recharts pipeline health charts, Express/Vercel serverless routing with JSON validation, and multi-backend FastAPI REST integration with structured 400/404/502 error & retry handling.',
     metrics: [
-      { label: 'Core Workflow', value: 'Intake & Scoring', change: 'Lead qualification pipeline', isPositive: true },
-      { label: 'Outreach Tools', value: 'Follow-Up Pipeline', change: 'AI-assisted draft workflow', isPositive: true },
-      { label: 'Interface', value: 'Fully Responsive', change: 'Built with React & Tailwind', isPositive: true },
+      { label: 'Core Stack', value: 'React + TypeScript', change: 'Strict props & API contracts', isPositive: true },
+      { label: 'Data Visualization', value: 'Recharts Analytics', change: 'Pipeline health & funnel charts', isPositive: true },
+      { label: 'Backend & APIs', value: 'Express + FastAPI', change: 'Serverless proxy & retry logic', isPositive: true },
     ],
-    stack: ['React', 'JavaScript (ES6+)', 'Vite', 'Tailwind CSS', 'AI Pipeline', 'Vercel'],
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'Recharts', 'Express.js', 'Vercel Serverless', 'FastAPI REST APIs'],
     summary:
-      'Built LeadPilot AI, an interactive lead qualification and follow-up pipeline workspace that streamlines inbound lead intake, structured qualification scoring, pipeline stage management, and tailored follow-up messaging inside a unified React interface.',
+      'Engineered LeadPilot AI, a full-stack lead qualification and follow-up pipeline workspace built with React, TypeScript, Tailwind CSS, and Recharts. Integrates Express/Vercel serverless API endpoints with a FastAPI backend, enforcing strict TypeScript request/response contracts, JSON payload validation, and resilient 400/404/502 error and retry handling.',
     challenges: [
-      'Keeping lead intake records, qualification scoring breakdowns, and follow-up drafts synchronized cleanly within a single responsive workspace.',
-      'Designing accessible modal dialogs, datetime scheduling inputs, and pipeline state filters with keyboard and screen-reader ARIA attributes.',
-      'Handling asynchronous AI evaluation states and error recovery gracefully without interrupting pipeline navigation.',
+      'Aligning strict TypeScript component props, pipeline state models, and request/response contracts across Express serverless proxy routes and a FastAPI backend.',
+      'Handling HTTP 400 validation errors, 404 missing records, and 502 upstream gateway failures gracefully with deterministic retry paths and clear UI feedback.',
+      'Rendering responsive Recharts pipeline health analytics alongside interactive lead intake and follow-up draft workflows without layout jank.',
     ],
     architecturalDecisions: [
-      'Structured modular React state views separating pipeline stages, individual lead qualification details, and follow-up draft composition.',
-      'Used Tailwind CSS utility tokens paired with Plus Jakarta Sans, DM Sans, and JetBrains Mono for scannable data hierarchy.',
-      'Implemented ARIA-labeled interactive controls, keyboard-accessible dialogs, and resilient loading/error handling states.',
+      'Defined shared TypeScript interfaces and runtime JSON validators across API client contracts, Express/Vercel serverless handlers, and UI state.',
+      'Built interactive Recharts visualizations to monitor lead stage distribution, qualification scores, and follow-up pipeline health.',
+      'Centralized REST API integration with typed error normalization for 400/404/502 responses, retry backoff, and accessible ARIA dialogs.',
     ],
     impactDescription:
-      'Delivers a focused, unified workspace for qualifying incoming leads and managing structured follow-ups without context switching.',
+      'Unifies lead intake, AI qualification scoring, Recharts pipeline analytics, and follow-up execution behind resilient multi-backend REST APIs.',
+    githubUrl: 'https://github.com/ShaheeraSadia/leadpilot-frontend',
     liveUrl: 'https://leadpilot-ai-six-dun.vercel.app/',
     codeSnippet: {
-      filename: 'leadQualificationPipeline.js',
-      language: 'javascript',
-      code: `// Classifies lead intake priority and maps next follow-up stage
-export function qualifyLeadStage(lead) {
-  const priority =
-    lead.fitScore >= 85 && lead.intentLevel === 'High'
-      ? 'Qualified'
-      : lead.fitScore >= 60
-        ? 'Warm'
-        : 'Prospect';
+      filename: 'leadApiClient.ts',
+      language: 'typescript',
+      code: `// Strictly typed REST client aligning Vercel/Express proxy & FastAPI contracts
+export interface LeadQualificationPayload {
+  company: string;
+  contactEmail: string;
+  notes: string;
+}
 
-  return {
-    ...lead,
-    stage: priority,
-    followUpScheduledAt: lead.scheduledAt || null,
-  };
+export async function submitLeadQualification(payload: LeadQualificationPayload, retries = 2) {
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    const res = await fetch('/api/leads/qualify', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+
+    if (res.ok) return res.json();
+    if (res.status === 400 || res.status === 404) throw new Error(\`Request rejected (\${res.status})\`);
+    if (res.status === 502 && attempt < retries) continue;
+    throw new Error(\`Upstream API error (\${res.status})\`);
+  }
 }`,
-      explanation: 'Evaluates lead qualification inputs to assign pipeline stages and organize scheduled follow-up actions cleanly.',
+      explanation: 'Enforces TypeScript request contracts while normalizing 400/404 validation responses and retrying transient 502 gateway errors across serverless and FastAPI routes.',
     },
     benchmarkComparison: [
-      { metricName: 'Lead Triage', before: 'Disconnected spreadsheets', after: 'Qualification Pipeline', improvement: 'Structured stages' },
-      { metricName: 'Follow-Up Prep', before: 'Manual copy & paste', after: 'Integrated Draft Flow', improvement: 'Unified workspace' },
-      { metricName: 'Accessibility UI', before: 'Unlabeled custom cards', after: 'ARIA-Labeled Controls', improvement: 'Accessible workspace' },
+      { metricName: 'API Resilience', before: 'Unhandled fetch errors', after: '400/404/502 Retry Flow', improvement: 'Multi-backend sync' },
+      { metricName: 'Type Safety', before: 'Untyped JSON payloads', after: 'Strict TypeScript', improvement: 'Contract validation' },
+      { metricName: 'Pipeline Visibility', before: 'Static lead tables', after: 'Recharts Analytics', improvement: 'Interactive funnel' },
     ],
   },
   {
@@ -579,29 +592,29 @@ export function useStudioControls(initialParams) {
 export const experienceData: ExperienceItem[] = [
   {
     id: 'exp-1',
-    role: 'Front-End Engineer (Self-Initiated)',
-    company: 'Independent Projects — Toolkit Pro & Brand Identity Suite',
+    role: 'Front-End & Full-Stack Web Developer',
+    company: 'Independent Projects — LeadPilot AI, Toolkit Pro & Brand Identity Suite',
     period: '2023 — Present',
     location: 'Self-initiated & Remote',
-    type: 'Full-time',
+    type: 'Independent',
     summary:
-      'Engineered client-side web utility platforms and brand identity engines featuring browser-based media compression, format converters, and automated CSS token generators.',
+      'Engineered full-stack AI workflows, client-side web utility platforms, and brand identity engines featuring React, TypeScript, Recharts analytics, Express/Vercel serverless APIs, and browser-based Web Workers.',
     achievements: [
+      'Built LeadPilot AI with React, TypeScript, Recharts pipeline health charts, Express/Vercel serverless endpoints, and FastAPI REST integration with 400/404/502 error & retry handling.',
       'Architected client-side Web Worker execution pipelines for off-thread media compression and asset conversion, executing compute directly in the browser with guaranteed user data privacy.',
       'Spearheaded real-time WCAG 2.1 AA color contrast evaluators and multi-format CSS/Tailwind design token export pipelines used by digital creators and developers.',
-      'Delivered rapid page load speeds and responsive interaction latency by deploying client-side asset compilation on Vercel.',
       'Designed accessible mobile-first interfaces with tactile touch feedback and automatic dark/light mode balance across all viewports.',
     ],
-    technologies: ['React', 'JavaScript (ES6+)', 'Web Workers', 'Canvas API', 'Tailwind CSS', 'Vercel'],
-    statsBadge: 'Client-Side Architecture',
+    technologies: ['React', 'TypeScript', 'Next.js', 'Express.js', 'Recharts', 'Web Workers', 'Tailwind CSS', 'Vercel'],
+    statsBadge: 'Independent Projects',
   },
   {
     id: 'exp-2',
-    role: 'Front-End Developer (Self-Initiated)',
+    role: 'Front-End Developer',
     company: 'Independent Projects — App Tool & Web Utilities',
     period: '2022 — 2024',
     location: 'Self-initiated & Remote',
-    type: 'Full-time',
+    type: 'Independent',
     summary:
       'Built responsive web utility portals, curated product showcases, and interactive tools with accessible touch controls and client-side state management.',
     achievements: [
@@ -610,25 +623,25 @@ export const experienceData: ExperienceItem[] = [
       'Standardized design tokens and enforced strict WCAG 2.1 AA contrast requirements across product grids, interactive badges, and utility cards.',
       'Refactored touch interface interactions across mobile viewports to deliver fluid scrolling and accessible tap targets.',
     ],
-    technologies: ['React', 'JavaScript (ES6+)', 'Tailwind CSS', 'LocalStorage API', 'Git', 'Vercel'],
-    statsBadge: 'Responsive Web Tools',
+    technologies: ['React', 'TypeScript', 'JavaScript (ES6+)', 'Tailwind CSS', 'LocalStorage API', 'Git', 'Vercel'],
+    statsBadge: 'Independent Projects',
   },
   {
     id: 'exp-3',
     role: 'Front-End & Web Developer',
-    company: 'Independent Client & Web Projects',
-    period: '2021 — 2023',
-    location: 'Self-initiated & Remote',
-    type: 'Full-time',
+    company: 'Freelance / Client Projects & Local Business Storefronts',
+    period: '2021 — Present',
+    location: 'Remote',
+    type: 'Freelance / Client',
     summary:
-      'Built user-centric interfaces, performance-driven web tools, and full-stack local development environments from foundations started on freeCodeCamp in 2021.',
+      'Built user-centric client storefronts (including Hot Cake Bakers), performance-driven web tools, and local development environments from foundations started on freeCodeCamp in 2021.',
     achievements: [
-      'Built and launched 20+ custom web applications, translating complex client workflows into intuitive, user-friendly front-end interfaces.',
+      'Built and launched custom web applications and production storefronts, translating business and client workflows into intuitive, responsive front-end interfaces.',
       'Configured local server setups and database management environments using XAMPP, phpMyAdmin, LocalWP, and custom WordPress implementations.',
       'Established automated deployment pipelines using Git version control, GitHub repositories, and automated edge hosting on Vercel and cPanel.',
     ],
     technologies: ['React', 'JavaScript', 'HTML5/CSS3', 'WordPress', 'MySQL', 'Git'],
-    statsBadge: 'Since 2021',
+    statsBadge: 'Freelance / Client Projects',
   },
 ];
 
@@ -728,6 +741,7 @@ export const skillCategories: SkillCategory[] = [
     category: 'Front-End Core',
     skills: [
       { name: 'React', level: 'Production', experienceYears: 'Since 2021', focus: 'Hooks, Functional Components, Component Architecture' },
+      { name: 'TypeScript', level: 'Production', experienceYears: 'Production', focus: 'Strict component props, state models, and API request/response contracts' },
       { name: 'Next.js', level: 'Production', experienceYears: 'Specialized', focus: 'App Router, Server Components, SSR/SSG, Static Export' },
       { name: 'JavaScript (ES6+)', level: 'Production', experienceYears: 'Since 2021', focus: 'Async/Await, Web Workers, ArrayBuffers, DOM APIs' },
       { name: 'HTML5 & CSS3', level: 'Production', experienceYears: 'Since 2021', focus: 'Semantic HTML, Flexbox, CSS Grid, Responsive Design' },
@@ -735,20 +749,22 @@ export const skillCategories: SkillCategory[] = [
     ],
   },
   {
-    category: 'Performance & Architecture',
+    category: 'APIs, Performance & Visualization',
     skills: [
+      { name: 'Express.js & Serverless APIs', level: 'Production', experienceYears: 'Production', focus: 'Node/Express endpoints, Vercel serverless routing, JSON validation' },
+      { name: 'REST API Integration', level: 'Production', experienceYears: 'Production', focus: 'Multi-backend alignment (FastAPI + Express), 400/404/502 error & retry handling' },
+      { name: 'Recharts & Chart.js', level: 'Production', experienceYears: 'Production', focus: 'Interactive pipeline health, funnel metrics, and analytics charts' },
       { name: 'Progressive Web Apps (PWA)', level: 'Production', experienceYears: 'Specialized', focus: 'Service Workers, Offline-first, Web App Manifest & Caching' },
       { name: 'Client-Side Web Workers', level: 'Production', experienceYears: 'Specialized', focus: 'Off-thread media compression, asset pipelines & zero-jank compute' },
       { name: 'WCAG 2.1 AA Standards', level: 'Production', experienceYears: 'Standards', focus: 'AAA Contrast, Accessible touch targets, Radical A11y' },
       { name: 'Responsive UI/UX Design', level: 'Production', experienceYears: 'Mobile-First', focus: 'Mobile-first architectures, tactile micro-interactions' },
-      { name: 'Chart.js / Data Viz', level: 'Production', experienceYears: 'Specialized', focus: 'Data-dense dark dashboards, responsive charts' },
     ],
   },
   {
     category: 'Tooling & Deployment',
     skills: [
       { name: 'Git & GitHub', level: 'Production', experienceYears: 'Core', focus: 'Version control, Branching workflows, Repository management' },
-      { name: 'Vercel Edge Hosting', level: 'Production', experienceYears: 'Deploy', focus: 'Edge deployments, Core Web Vitals, zero-runtime compilation' },
+      { name: 'Vercel Edge Hosting', level: 'Production', experienceYears: 'Deploy', focus: 'Edge deployments, Serverless functions, Core Web Vitals' },
       { name: 'cPanel & Web Hosting', level: 'Production', experienceYears: 'Deploy', focus: 'DNS management, SSL, FTP, Domain routing' },
       { name: 'Vite & Build Tooling', level: 'Production', experienceYears: 'Core', focus: 'Fast bundling, HMR, Module federation, Asset pipelines' },
     ],

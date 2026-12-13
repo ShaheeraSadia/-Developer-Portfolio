@@ -167,12 +167,8 @@ export const Navbar: React.FC<NavbarProps> = ({
             id="nav-logo"
             className="flex items-center gap-2 text-sm font-semibold text-[#f8fafc] hover:text-[#3b82f6] transition-colors group cursor-pointer"
           >
-            <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg overflow-hidden border border-blue-500/40 bg-[#0a0d12] shadow-sm group-hover:border-blue-400 transition-all shrink-0">
-              <img
-                src="/assets/aistudio/OIP_3c866659.jpg"
-                alt="Shaheera Sadia"
-                className="w-full h-full object-cover"
-              />
+            <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg flex items-center justify-center border border-blue-500/40 bg-[#0f172a] shadow-sm group-hover:border-blue-400 transition-all shrink-0">
+              <Code2 className="w-4 h-4 text-blue-400" />
             </div>
             <span className="tracking-tight text-sm sm:text-base font-bold text-[#f8fafc]">
               Shaheera <span className="text-[#3b82f6] font-normal">Sadia</span>

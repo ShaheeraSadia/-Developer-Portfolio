@@ -5,7 +5,8 @@ import {
   ExternalLink,
   MapPin,
   Clock,
-  UserCheck
+  UserCheck,
+  Code2
 } from 'lucide-react';
 import { aboutMeData, developerConfig, educationCertificationsData } from '../data/portfolioData';
 import { useSEO } from '../hooks/useSEO';
@@ -42,13 +43,8 @@ export const AboutSection: React.FC = () => {
           <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#1e293b] pb-5">
             <div className="flex items-center gap-3.5">
               <div className="relative shrink-0">
-                <div className="w-14 h-14 rounded-full overflow-hidden border-2 border-blue-500/50 p-0.5 bg-[#0a0d12] shadow-sm">
-                  <img
-                    src="/assets/aistudio/OIP_3c866659.jpg"
-                    alt="Shaheera Sadia - Front-End Developer"
-                    className="w-full h-full object-cover rounded-full"
-                    loading="lazy"
-                  />
+                <div className="w-14 h-14 rounded-full flex items-center justify-center border-2 border-blue-500/50 bg-[#0a0d12] shadow-sm">
+                  <Code2 className="w-6 h-6 text-blue-400" />
                 </div>
                 <span className="absolute bottom-0 right-0 w-3.5 h-3.5 rounded-full bg-emerald-500 border-2 border-[#0f172a]" title="Online / Available" />
               </div>
@@ -120,10 +116,10 @@ export const AboutSection: React.FC = () => {
 
               <div className="space-y-4 text-sm sm:text-base text-slate-300 font-sans leading-relaxed">
                 <p>
-                  I am a <strong className="text-white font-semibold">Front-End Developer</strong> building clean, responsive web applications and client-side browser utilities since 2021.
+                  I am a <strong className="text-white font-semibold">Front-End &amp; Full-Stack Web Developer</strong> building responsive web applications, REST API integrations, and client-side browser utilities since 2021.
                 </p>
                 <p>
-                  My engineering journey began on freeCodeCamp in 2021, and since then I have focused on <strong className="text-white font-semibold">React</strong>, <strong className="text-white font-semibold">JavaScript (ES6+)</strong>, and <strong className="text-white font-semibold">Tailwind CSS</strong>. I leverage browser-native capabilities—such as <strong className="text-blue-400 font-medium">Web Workers</strong> and client-side processing—to deliver fast web utilities with instant responsiveness and user data privacy.
+                  My engineering journey began on freeCodeCamp in 2021, and since then I have focused on <strong className="text-white font-semibold">React</strong>, <strong className="text-white font-semibold">TypeScript</strong>, <strong className="text-white font-semibold">Next.js</strong>, and <strong className="text-white font-semibold">Tailwind CSS</strong> alongside <strong className="text-blue-400 font-medium">Express.js serverless APIs</strong> and browser-native <strong className="text-blue-400 font-medium">Web Workers</strong>.
                 </p>
               </div>
 
@@ -152,7 +148,7 @@ export const AboutSection: React.FC = () => {
             <div className="grid grid-cols-3 gap-5">
               <div className="bg-[#0f172a] p-5 rounded-2xl border border-[#1e293b] text-center space-y-1 shadow-sm">
                 <span className="text-2xl sm:text-3xl font-bold font-mono text-white block">Since 2021</span>
-                <span className="text-xs text-slate-400 block font-medium">Front-End Engineer</span>
+                <span className="text-xs text-slate-400 block font-medium">Front-End &amp; Full-Stack</span>
               </div>
               <div className="bg-[#0f172a] p-5 rounded-2xl border border-[#1e293b] text-center space-y-1 shadow-sm">
                 <span className="text-2xl sm:text-3xl font-bold font-mono text-blue-400 block">6 <span className="text-sm font-sans font-normal text-blue-300/80">+1</span></span>

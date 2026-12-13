@@ -60,7 +60,7 @@ export async function generateResumeDocx(filename = 'Shaheera_Sadia_Resume.docx'
             spacing: { after: 120 },
             children: [
               new TextRun({
-                text: `${developerConfig.role} | Web Applications Since 2021`,
+                text: 'Front-End & Full-Stack Web Developer • React, TypeScript, Next.js | Since 2021',
                 bold: true,
                 size: 22, // 11pt
                 color: '2563EB',

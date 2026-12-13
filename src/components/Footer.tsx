@@ -39,19 +39,15 @@ export const Footer: React.FC<FooterProps> = ({ activeSection = 'home', onOpenRe
         
         {/* Brand & Identity */}
         <div className="flex items-center gap-3">
-          <div className="w-9 h-9 rounded-full overflow-hidden border border-blue-500/40 bg-[#0a0d12] shadow-sm shrink-0">
-            <img
-              src="/assets/aistudio/OIP_3c866659.jpg"
-              alt="Shaheera Sadia"
-              className="w-full h-full object-cover"
-            />
+          <div className="w-9 h-9 rounded-full flex items-center justify-center border border-blue-500/40 bg-[#0f172a] shadow-sm shrink-0">
+            <Code2 className="w-4 h-4 text-blue-400" />
           </div>
           <div>
             <span className="text-sm font-bold text-white block">
               Shaheera Sadia
             </span>
             <span className="text-xs text-slate-400 font-sans">
-              Front-End Developer • Since 2021
+              Front-End &amp; Full-Stack Developer • Since 2021
             </span>
           </div>
         </div>

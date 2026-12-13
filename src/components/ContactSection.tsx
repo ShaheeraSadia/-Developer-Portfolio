@@ -230,7 +230,7 @@ export const ContactSection: React.FC = () => {
             </h2>
           </div>
           <p className="text-sm sm:text-base text-slate-300 max-w-md leading-relaxed font-sans">
-            Available for full-time engineering roles, frontend contract work, and client-side architecture consulting.
+            Available for full-time front-end &amp; full-stack engineering roles, contract work, and web architecture consulting.
           </p>
         </div>
 
@@ -476,6 +476,7 @@ export const ContactSection: React.FC = () => {
                       className="w-full bg-[#0a0d12] border border-[#1e293b] focus:border-[#3b82f6] rounded-xl px-4 py-2.5 text-sm text-[#f8fafc] outline-none transition-colors cursor-pointer"
                     >
                       <option value="Frontend Web App (React / SPA)">Frontend Web App (React / SPA)</option>
+                      <option value="Full-Stack Web Application (React / TypeScript / API)">Full-Stack Web App (React / TypeScript / API)</option>
                       <option value="Full-Time Engineering Role">Full-Time Engineering Role</option>
                       <option value="Performance & Web Worker Optimization">Performance &amp; Web Worker Optimization</option>
                       <option value="Design System & UI Architecture">Design System &amp; UI Architecture</option>

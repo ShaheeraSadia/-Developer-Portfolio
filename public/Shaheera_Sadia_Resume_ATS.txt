@@ -1,55 +1,83 @@
 SHAHEERA SADIA
-Front-End & Mobile Application Developer | Remote
+Front-End & Full-Stack Web Developer • React, TypeScript, Next.js | Remote
 Email: shaheerasadia@gmail.com | Portfolio: shaheera-sadia.vercel.app | GitHub: https://github.com/shaheerasadia | LinkedIn: https://www.linkedin.com/in/shaheera-sadia-038944374/
-Location: Remote | Availability: Available for opportunities | Remote | Front-End & Mobile Application Developer
+Location: Remote | Availability: Available immediately | Full-Time & Contract
 
 ============================================================
 PROFESSIONAL SUMMARY
 ============================================================
-Performance-focused Front-End & Mobile Application Developer with 5+ years of experience engineering high-speed web applications, accessible user interfaces, and privacy-first browser utilities. Specialized in React, JavaScript (ES6+), Vite, Tailwind CSS, and off-thread Web Worker pipelines. Proven track record of eliminating server overhead, accelerating load performance, and delivering WCAG 2.1 AA compliant digital experiences.
+Front-End & Full-Stack Web Developer engineering accessible, performance-driven web applications, PWAs, and client-side browser utilities since 2021. Proficient in React, TypeScript, Next.js, modern JavaScript (ES6+), Express.js & Vercel serverless APIs, REST API integration (FastAPI + Express), Recharts data visualization, Vite, and Tailwind CSS with practical expertise in off-thread Web Worker compute and WCAG 2.1 AA accessibility.
 
 ============================================================
 CORE TECHNICAL PROFICIENCIES
 ============================================================
 • FRONT-END CORE:
-  React (Mastery, 5+ yrs), JavaScript (ES6+) (Mastery, 5+ yrs), HTML5 & CSS3 (Mastery, 5+ yrs), Tailwind CSS (Expert, 4+ yrs)
+  React, TypeScript (Strict component props, state models, API contracts), Next.js, JavaScript (ES6+), HTML5 & CSS3, Tailwind CSS
 
-• PERFORMANCE & ACCESSIBILITY:
-  Client-Side Web Workers (Specialist, 4+ yrs), WCAG 2.1 AA Standards (Expert, 5+ yrs), Responsive UI/UX Design (Mastery, 5+ yrs), Chart.js / Data Viz (Expert, 3+ yrs)
+• APIS, PERFORMANCE & VISUALIZATION:
+  Express.js & Serverless APIs (Node/Express endpoints, Vercel serverless routing, JSON validation), REST API Integration (Multi-backend alignment FastAPI + Express, 400/404/502 error & retry handling), Recharts & Chart.js (Interactive pipeline health and analytics charts), Progressive Web Apps (PWA), Client-Side Web Workers, WCAG 2.1 AA Standards, Responsive UI/UX Design
 
 • TOOLING & DEPLOYMENT:
-  Git & GitHub (Expert, 5+ yrs), Vercel & Web Analytics (Expert, 4+ yrs), cPanel & Web Hosting (Proficient, 4+ yrs), Vite & Webpack (Expert, 4+ yrs)
+  Git & GitHub, Vercel Edge Hosting & Serverless Functions, cPanel & Web Hosting, Vite & Build Tooling
 
 • DATABASE & ENVIRONMENTS:
-  XAMPP & LocalWP (Proficient, 4+ yrs), phpMyAdmin & MySQL (Proficient, 4+ yrs), WordPress (Advanced, 4+ yrs)
+  XAMPP & LocalWP, phpMyAdmin & MySQL, WordPress
 
 ============================================================
-PROFESSIONAL WORK EXPERIENCE
+KEY FEATURED PRODUCTION PROJECTS
 ============================================================
-FRONT-END DEVELOPER | Independent Projects & Client-Side Tools
-2024 — Present | Remote
-  - Architected a 100% client-side Web Worker execution pipeline for off-thread media compression and asset conversion, eliminating cloud compute costs by 100% while guaranteeing user data privacy.
+• LEADPILOT AI — LEAD QUALIFICATION & FOLLOW-UP PIPELINE
+  Live Demo: https://leadpilot-ai-six-dun.vercel.app/ | GitHub: https://github.com/ShaheeraSadia/leadpilot-frontend
+  Tech Stack: React, TypeScript, Tailwind CSS, Recharts, Express/Serverless, FastAPI
+  Problem Solved: Inbound leads stall when qualification scoring, pipeline health analytics, and follow-up drafting sit across disconnected tools or fail silently on cross-backend API errors.
+  What Was Built: Strictly typed React & TypeScript workspace featuring Recharts pipeline health charts, Express/Vercel serverless proxy routes with JSON validation, and multi-backend FastAPI REST integration with 400/404/502 error & retry handling.
+
+• SECULENS AI — CODE AUDITOR
+  Live Demo: https://secu-lens-ai-cybersecurity-code-aud-ecru.vercel.app/ | GitHub: https://github.com/shaheerasadia/secu-lens-ai
+  Tech Stack: React, Vite, Gemini AI, Tailwind CSS, OWASP
+
+• TOOLKIT PRO
+  Live Demo: https://toolkit-pro-chi.vercel.app/ | GitHub: https://github.com/shaheerasadia/toolkit-pro
+  Tech Stack: React, Web Workers, JavaScript, Tailwind CSS
+
+• BRAND IDENTITY GENERATOR
+  Live Demo: https://brand-identity-five.vercel.app/ | GitHub: https://github.com/shaheerasadia/brand-identity-generator
+  Tech Stack: React, Tailwind CSS, Canvas API, Web Workers
+
+• APP TOOL — WEB UTILITIES & STORE HUB
+  Live Demo: https://app-tool.vercel.app/ | GitHub: https://github.com/shaheerasadia/app-tool
+  Tech Stack: JavaScript, CSS3, LocalStorage, Responsive UI
+
+• HOT CAKE BAKERS — BAKERY & DIRECT ORDERING STOREFRONT
+  Live Demo: https://hot-cake-bakers.vercel.app/
+  Tech Stack: React, Tailwind CSS, Vite, Lucide Icons, Vercel
+
+============================================================
+INDEPENDENT & CLIENT PROJECTS EXPERIENCE
+============================================================
+FRONT-END & FULL-STACK WEB DEVELOPER | Independent Projects (LeadPilot AI, Toolkit Pro & Brand Identity Suite)
+2023 — Present | Independent | Self-initiated & Remote
+  - Built LeadPilot AI with React, TypeScript, Recharts pipeline health charts, Express/Vercel serverless endpoints, and FastAPI REST integration with 400/404/502 error & retry handling.
+  - Architected client-side Web Worker execution pipelines for off-thread media compression and asset conversion, executing compute directly in the browser with guaranteed user data privacy.
   - Spearheaded real-time WCAG 2.1 AA color contrast evaluators and multi-format CSS/Tailwind design token export pipelines used by digital creators and developers.
-  - Reduced initial page load speeds and achieved sub-100ms interaction latency by deploying zero-runtime asset compilation on Vercel.
-  - Integrated privacy-compliant AdSense/Monetag ad revenue models and RSS distribution feeds while maintaining 0 Cumulative Layout Shift (CLS) for optimal core web vitals.
-  - Designed accessible mobile-first interfaces with snappy :active touch feedback and automatic dark/light mode balance across all viewports.
-  Tech Stack: React, JavaScript (ES6+), Web Workers, Canvas API, Tailwind CSS, Vercel
+  - Designed accessible mobile-first interfaces with tactile touch feedback and automatic dark/light mode balance across all viewports.
+  Tech Stack: React, TypeScript, Next.js, Express.js, Recharts, Web Workers, Tailwind CSS, Vercel
 
 ------------------------------------------------------------
 
-FRONT-END DEVELOPER | Independent Projects
-2023 — 2024 | Remote
-  - Developed responsive e-commerce web applications, interactive web utilities, and shopping platforms reaching global mobile and desktop users.
-  - Engineered client-side shopping cart state architectures using localized persistence models, achieving instant UI updates with zero database query overhead.
-  - Standardized design tokens and enforced strict WCAG 2.1 AA contrast requirements across product catalog grids, interactive badges, and checkout flows.
-  - Refactored touch interface interactions across low-end mobile hardware to deliver smooth 60fps scrolling and responsive tap targets.
-  Tech Stack: React, JavaScript (ES6+), Tailwind CSS, LocalStorage API, Git, Vercel
+FRONT-END DEVELOPER | Independent Projects (App Tool & Web Utilities)
+2022 — 2024 | Independent | Self-initiated & Remote
+  - Developed responsive web applications, interactive web utilities, and curated showcases reaching mobile and desktop users.
+  - Engineered client-side state architectures using localized persistence models, achieving immediate UI updates without server roundtrips.
+  - Standardized design tokens and enforced strict WCAG 2.1 AA contrast requirements across product catalog grids, interactive badges, and utility cards.
+  - Refactored touch interface interactions across mobile viewports to deliver fluid scrolling and accessible tap targets.
+  Tech Stack: React, TypeScript, JavaScript (ES6+), Tailwind CSS, LocalStorage API, Git, Vercel
 
 ------------------------------------------------------------
 
-WEB & MOBILE APPLICATION DEVELOPER | Independent Projects
-2021 — 2023 | Remote
-  - Built and launched 20+ custom web applications, translating complex client workflows into intuitive, user-friendly front-end interfaces.
+FRONT-END & WEB DEVELOPER | Freelance / Client Projects & Local Business Storefronts
+2021 — Present | Freelance / Client | Remote
+  - Built and launched custom web applications and production storefronts (including Hot Cake Bakers), translating business and client workflows into intuitive, responsive front-end interfaces.
   - Configured local server setups and database management environments using XAMPP, phpMyAdmin, LocalWP, and custom WordPress implementations.
   - Established automated deployment pipelines using Git version control, GitHub repositories, and automated edge hosting on Vercel and cPanel.
   Tech Stack: React, JavaScript, HTML5/CSS3, WordPress, MySQL, Git
@@ -67,14 +95,10 @@ ACCREDITED EDUCATION & CERTIFICATIONS
   Modern HTML5 semantic architecture, advanced CSS3 Flexbox and Grid, media query breakpoints, and strict WCAG accessibility compliance across 300 hours of coursework and web design projects.
   Credential: https://www.freecodecamp.org/certification/shaheerasadia/responsive-web-design-v8
 
-• AI for Oceans: Hour of Code — Code.org
-  Issued: Completed [Certificate of Completion]
-  Practical training in machine learning classification models, ethical training data curation, bias reduction, and computer vision classification.
-
 ============================================================
 CORE ENGINEERING PRINCIPLES
 ============================================================
-• 100% Client-side zero server latency architectures
-• WCAG 2.1 contrast standards & radical accessibility
-• Responsive mobile/web design with snappy :active touch feedback
-• Zero-jank UI performance offloading tasks to Web Workers
+• Fast client-side zero server latency architectures
+• Accessible, high-contrast UI across all viewports
+• Responsive mobile-first web design with tactile touch feedback
+• Smooth UI performance offloading compute to Web Workers
